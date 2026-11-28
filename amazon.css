@@ -1,0 +1,98 @@
+*{
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+.head{
+    height: 100px;
+    background-color: rgb(22, 22, 51);
+}
+
+.upper{
+    height: 60px;
+    background-color: rgb(14, 14, 25);
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    
+
+}
+
+.img:hover{
+    border: solid 1px white;
+    cursor: pointer;
+}
+.location{
+    display: flex;
+    color: aliceblue;
+}
+
+.light_font{
+    color: rgb(212, 210, 210);
+    font-size: 15px;
+}
+
+.font{
+    font-size: 17px;
+    font-weight: bolder;
+    color: aliceblue;
+}
+
+.mid_deals{
+    display: flex;
+    width: 800px;
+    height: 40px;
+    background-color: aliceblue;
+    gap: 15px;
+    border-radius: 6px;
+    
+
+}
+
+.deals{
+    width: 60px;
+    text-align: center;
+    padding: 10px;
+    background-color: rgb(213, 210, 210);
+    border-radius: 6px 0 0 6px;
+    font-size: 14px;
+    color: rgb(88, 88, 88);
+}
+
+.search{
+    width: 690px;
+}
+
+.search_bar{
+    width: 50px;
+    background-color: rgb(238, 203, 156);
+    padding: 10px;
+    border-radius: 0 6px 6px 0;
+}
+.lang{
+    display: flex;
+    gap: 5px;
+}
+
+
+.cart{
+    display: flex;
+    color: aliceblue;
+    gap: 5px;
+}
+
+.menu{
+    display: flex;
+    margin-left: 20px;
+    gap: 5px;
+}
+
+.bottom{
+    display: flex;
+    color: aliceblue;
+    gap: 15px;
+    font-size: 17px;
+    padding: 8px;
+    font-weight: 12px;
+}

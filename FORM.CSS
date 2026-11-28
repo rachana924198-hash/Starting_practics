@@ -1,0 +1,153 @@
+
+
+
+
+
+*{
+    box-sizing: border-box;
+    /* margin: 0;
+    padding: 0; */
+}
+/* 
+.main{
+    background-color: rgb(251, 246, 240);
+    width: 600px;
+    height: 700px;
+    border-radius: 6px;
+    margin-top: 70px;
+    margin-left: 450px;
+}
+
+.first{
+    background-color: blue;
+    text-align: center;
+    height: 100px;
+    padding: 20px;
+    color: aliceblue;
+    border-radius: 6px 6px;
+    
+}
+
+.d{
+    font-size: 25px;
+ font-weight: bold;
+}
+
+.form{
+    padding: 5px 25px 5px 25px;
+   display: flex;
+   flex-direction: column;
+   gap: 20px;
+}
+
+.a{
+    display: flex;
+    flex-direction: column;
+
+}
+
+.b{
+     display: flex;
+    flex-direction: column;
+}
+.c{
+    display: flex;
+    flex-direction: row;
+    gap: 300px;
+}
+
+.e{
+    background-color: blue;
+    height: 50px;
+    border-radius: 10px;
+    text-align: center;
+    padding: 12px;
+    color: aliceblue;
+    font-size: 20px;
+}
+
+.f{
+    margin-left: 250px;
+} */
+
+
+
+
+
+.main{
+display: flex;
+height: 700px;
+width: 1000px;
+margin-left: 220px;
+margin-top: 60px;
+
+
+}
+
+.main1{
+background-color: rgb(157, 33, 33);
+width:900px;
+border-radius: 10px 0px 0px 10px;
+color: aliceblue;
+text-align: center;
+
+}
+
+.a{
+    font-size: 40px;
+    font-weight: bolder;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 250px;
+}
+
+.b{
+    border-radius: 20px;
+    padding: 10px 35px 10px 35px;
+    background: transparent;
+    border-color: aliceblue;
+    color: aliceblue;
+    
+    
+}
+    
+
+.main2{
+    background-color: rgb(237, 238, 238);
+    width: 900px;
+    border-radius: 0px 10px 10px 0px;
+    text-align: center;
+
+}
+
+.c{
+     font-size: 40px;
+    font-weight: bolder;
+    font-family: Arial, Helvetica, sans-serif;
+    margin-top: 90px;
+}
+
+.d{
+    border-radius: 50%;
+    
+}
+
+.e{
+    display: flex;
+    gap: 50px;
+    justify-content: center;
+    align-items: center;
+}
+
+.f{
+    margin-top: 20px; 
+}
+
+.g{
+    border-radius: 20px;
+    padding: 10px 35px 10px 35px;
+    background:  rgb(157, 33, 33);
+    border-color: aliceblue;
+    color: aliceblue;
+    margin-top: 30px;
+
+}
