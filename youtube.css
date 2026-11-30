@@ -102,6 +102,11 @@ border: 1px solid gray;
     display: flex;
     align-items: center;
     gap: 20px;
+    background-color: aqua;
+    text-align: center;
+    align-items: center;
+    height: 30px;
+    padding: ;
 }
 
 .fonts{
